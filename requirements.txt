@@ -1,0 +1,11 @@
+# Core dependencies
+langchain-core>=0.3.0,<1.0.0
+pydantic>=2.0.0,<3.0.0
+pyyaml>=6.0
+
+# Provider packages (install at least one)
+langchain-openai>=0.3.0,<1.0.0
+# langchain-anthropic>=0.3.0,<1.0.0  # Uncomment for Anthropic support
+
+# Testing
+pytest>=7.0.0

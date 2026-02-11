@@ -1,0 +1,23 @@
+# Default configuration for the Tool Calling & Structured Output workflow.
+#
+# Override any setting via command-line arguments or environment variables.
+
+# --- Chat Model ---
+model:
+  provider: "openai"           # "openai" or "anthropic"
+  name: null                   # Model name (null = provider default)
+  temperature: 0.0             # Sampling temperature
+
+# --- Tool Calling ---
+tool_calling:
+  tool_choice: "auto"          # "auto", "any", "required", or tool name
+  max_iterations: 10           # Max tool-calling loop iterations
+  tools:                       # Which tools to enable
+    - get_current_weather
+    - calculate
+    - search_knowledge_base
+
+# --- Structured Output ---
+structured_output:
+  method: "function_calling"   # "function_calling", "json_mode", "json_schema"
+  include_raw: false           # Include raw model output with parsed result
